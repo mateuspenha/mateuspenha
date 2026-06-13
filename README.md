@@ -1,3 +1,22 @@
+# Olá, eu sou o Mateus Penha 👋
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mateuspenha&show_icons=true&theme=nord&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Mateus" height="180em" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mateuspenha&layout=compact&theme=nord&langs_count=6" alt="Linguagens mais usadas" height="180em" />
+</div>
+
+---
+
+### 🚀 Sobre Mim
+
+Sou fundador da **KODE SOFTWARE** e atuo diretamente no desenvolvimento de soluções tecnológicas robustas e eficientes. Minha paixão é transformar ideias complexas em produtos digitais escaláveis, unindo a precisão das ferramentas clássicas à agilidade do desenvolvimento web moderno.
+
+* 💼 **Fundador & Desenvolvedor** na [KODE SOFTWARE](https://kodesoftware.com.br).
+* 🌐 **Foco atual:** Construção de produtos proprietários, SaaS e automação de documentos fiscais (DF-e).
+* 🎯 **Compromisso:** Entregar softwares limpos, modernos e de alto desempenho.
+
+---
+
 ### 🛠️ Stack Tecnológica
 
 Aqui estão algumas das principais ferramentas, linguagens e ambientes que utilizo no meu dia a dia profissional:
@@ -37,11 +56,4 @@ Aqui estão algumas das principais ferramentas, linguagens e ambientes que utili
 
 ### 📫 Vamos nos conectar?
 
-* **LinkedIn:** [linkedin.com/in/mateuspenha](https://linkedin.com/in/mateuspenha)
-* **Website:** [kodesoftware.com.br](https://kodesoftware.com.br)
-
-<br />
-
-<div align="center">
-  <img src="https://hits.seart-group.xyz/github-readme-stats/count?url=https://github.com/mateuspenha&title=Visitas%20no%20Perfil&titleBgColor=%232e3440&countBgColor=%234c566a&borderColor=%234c566a&txtColor=%23eceff4&labelColor=%23eceff4" alt="Contador de Visitas" />
-</div>
+* **LinkedIn:**
